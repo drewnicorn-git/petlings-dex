@@ -13,16 +13,16 @@ describe("bundled catalog", () => {
       seedCatalog.creatures.map((creature) => creature.id),
     );
     expect(parsed.catalog.recipes).toHaveLength(seedCatalog.recipes.length);
-    expect(parsed.catalog.creatures).toHaveLength(161);
-    expect(seedCatalog.recipes).toHaveLength(4817);
+    expect(parsed.catalog.creatures).toHaveLength(167);
+    expect(seedCatalog.recipes).toHaveLength(5454);
     const seaParsed = parseImport(seaBoard, "sea");
     expect(seaParsed.ok).toBe(true);
     if (!seaParsed.ok) return;
     expect(seaParsed.catalog.creatures.map((creature) => creature.id)).toEqual(
       seaCatalog.creatures.map((creature) => creature.id),
     );
-    expect(seaCatalog.creatures).toHaveLength(103);
-    expect(seaCatalog.recipes).toHaveLength(1199);
+    expect(seaCatalog.creatures).toHaveLength(113);
+    expect(seaCatalog.recipes).toHaveLength(1648);
     expect(seaCatalog.creatures.slice(0, 3).map((creature) => creature.id)).toEqual([
       "clownfish",
       "seahorse",
@@ -30,7 +30,7 @@ describe("bundled catalog", () => {
     ]);
     expect(seaCatalog.starters).toEqual(["clownfish", "seahorse", "crab"]);
     expect(parsed.catalog.creatures.some((creature) => "note" in creature)).toBe(false);
-  });
+  }, 60000);
 
   it("drops style, type, stats, and notes from an older export", () => {
     const parsed = parseImport({
