@@ -637,7 +637,7 @@ export function CreatureArt({
       // next/image dropped the GitHub Pages folder, so these use a plain image.
       // eslint-disable-next-line @next/next/no-img-element
       <img
-        src={assetPath(`/creatures/${portraitId}.jpg`)}
+        src={assetPath(`/creatures/${portraitId}.png`)}
         alt=""
         draggable={false}
         width={size}
