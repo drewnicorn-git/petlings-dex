@@ -569,6 +569,16 @@
       "id": "maelstrom-sailfish",
       "name": "Maelstrom Sailfish",
       "tier": 9
+    },
+    {
+      "id": "nebula-jelly",
+      "name": "Nebula Jelly",
+      "tier": 9
+    },
+    {
+      "id": "astral-hippocampus",
+      "name": "Astral Hippocampus",
+      "tier": 9
     }
   ],
   "recipes": [
@@ -11427,6 +11437,475 @@
       "parentB": "storm-marlin",
       "parentC": "void-angler",
       "resultId": "maelstrom-sailfish"
+    },
+    {
+      "id": "recipe-1823480b",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "star-jelly",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-26034b78",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "storm-marlin",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-af4c9301",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-36f8f54e",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-c9a07ec4",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-28a8f075",
+      "parentA": "star-jelly",
+      "parentB": "abyss-shark",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-76f9451e",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "star-jelly",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-c7c2c95c",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "storm-marlin",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-1c5217a2",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-85e95f7f",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-7b677c93",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-54507c59",
+      "parentA": "star-jelly",
+      "parentB": "crystal-nautilus",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-80e0ece9",
+      "parentA": "tempest-squid",
+      "parentB": "crystal-nautilus",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-79cd462e",
+      "parentA": "tempest-squid",
+      "parentB": "crystal-nautilus",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-803a800c",
+      "parentA": "tempest-squid",
+      "parentB": "crystal-nautilus",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-71533f73",
+      "parentA": "tempest-squid",
+      "parentB": "crystal-nautilus",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-0e97a40b",
+      "parentA": "tempest-squid",
+      "parentB": "glacier-narwhal",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-38389262",
+      "parentA": "tempest-squid",
+      "parentB": "glacier-narwhal",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-f5ea72e2",
+      "parentA": "tempest-squid",
+      "parentB": "glacier-narwhal",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-dfca7427",
+      "parentA": "tempest-squid",
+      "parentB": "glacier-narwhal",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-31a70abf",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "star-jelly",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-64ff44a5",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "storm-marlin",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-1e0a9014",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-cfc1a317",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-c24e4738",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-e9017386",
+      "parentA": "star-jelly",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-e5cfe952",
+      "parentA": "tempest-squid",
+      "parentB": "star-jelly",
+      "parentC": "tempest-squid",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-47a142cf",
+      "parentA": "tempest-squid",
+      "parentB": "star-jelly",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-896eb1ff",
+      "parentA": "tempest-squid",
+      "parentB": "star-jelly",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-1f936d3b",
+      "parentA": "tempest-squid",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-dd13fa69",
+      "parentA": "thunder-ray",
+      "parentB": "star-jelly",
+      "parentC": "thunder-ray",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-c57cf3ee",
+      "parentA": "thunder-ray",
+      "parentB": "star-jelly",
+      "parentC": "titan-crab",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-3dd05a45",
+      "parentA": "thunder-ray",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-60b5f781",
+      "parentA": "void-angler",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "nebula-jelly"
+    },
+    {
+      "id": "recipe-4fadea2e",
+      "parentA": "tempest-squid",
+      "parentB": "abyss-shark",
+      "parentC": "tempest-squid",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-f44f1ac3",
+      "parentA": "tempest-squid",
+      "parentB": "abyss-shark",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-e5a25599",
+      "parentA": "tempest-squid",
+      "parentB": "abyss-shark",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-3feb3ee2",
+      "parentA": "tempest-squid",
+      "parentB": "abyss-shark",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-14ef2a11",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "star-jelly",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-d35603c1",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "storm-marlin",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-0693dcf6",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "tempest-squid",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-86a5e0e3",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-d212457a",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-9be297bc",
+      "parentA": "star-jelly",
+      "parentB": "glacier-narwhal",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-88233306",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "star-jelly",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-0935f80e",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "storm-marlin",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-bd99e579",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "tempest-squid",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-f7f82734",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-392a9e86",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-d824e2f4",
+      "parentA": "star-jelly",
+      "parentB": "moon-orca",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-7bf689dc",
+      "parentA": "storm-marlin",
+      "parentB": "star-jelly",
+      "parentC": "storm-marlin",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-afc49704",
+      "parentA": "storm-marlin",
+      "parentB": "star-jelly",
+      "parentC": "tempest-squid",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-8e937d4d",
+      "parentA": "storm-marlin",
+      "parentB": "star-jelly",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-bba46804",
+      "parentA": "storm-marlin",
+      "parentB": "star-jelly",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-5350a4c0",
+      "parentA": "storm-marlin",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-9538ef70",
+      "parentA": "titan-crab",
+      "parentB": "star-jelly",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-3e85c7fd",
+      "parentA": "titan-crab",
+      "parentB": "star-jelly",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-f8aa25d9",
+      "parentA": "tempest-squid",
+      "parentB": "tempest-squid",
+      "parentC": "tempest-squid",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-aaf9b79d",
+      "parentA": "tempest-squid",
+      "parentB": "tempest-squid",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-1e0ca1ae",
+      "parentA": "tempest-squid",
+      "parentB": "tempest-squid",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-808bfa74",
+      "parentA": "tempest-squid",
+      "parentB": "tempest-squid",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-a8082037",
+      "parentA": "thunder-ray",
+      "parentB": "tempest-squid",
+      "parentC": "thunder-ray",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-b358b8c8",
+      "parentA": "thunder-ray",
+      "parentB": "tempest-squid",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-71ba2aec",
+      "parentA": "thunder-ray",
+      "parentB": "tempest-squid",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-753183d4",
+      "parentA": "titan-crab",
+      "parentB": "tempest-squid",
+      "parentC": "titan-crab",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-2592956c",
+      "parentA": "titan-crab",
+      "parentB": "tempest-squid",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
+    },
+    {
+      "id": "recipe-e18362ec",
+      "parentA": "void-angler",
+      "parentB": "tempest-squid",
+      "parentC": "void-angler",
+      "resultId": "astral-hippocampus"
     }
   ],
   "starters": [

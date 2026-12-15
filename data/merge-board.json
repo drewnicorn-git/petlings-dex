@@ -839,6 +839,61 @@
       "id": "tsunami-dragon",
       "name": "Tsunami Dragon",
       "tier": 9
+    },
+    {
+      "id": "snow-lion",
+      "name": "Snow Lion",
+      "tier": 9
+    },
+    {
+      "id": "ocean-sovereign",
+      "name": "Ocean Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "sky-sovereign",
+      "name": "Sky Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "time-phoenix",
+      "name": "Time Phoenix",
+      "tier": 10
+    },
+    {
+      "id": "forest-sovereign",
+      "name": "Forest Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "celestial-unicorn",
+      "name": "Celestial Unicorn",
+      "tier": 10
+    },
+    {
+      "id": "sun-griffin",
+      "name": "Sun Griffin",
+      "tier": 10
+    },
+    {
+      "id": "aurora-sovereign",
+      "name": "Aurora Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "frost-sovereign",
+      "name": "Frost Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "dream-sovereign",
+      "name": "Dream Sovereign",
+      "tier": 10
+    },
+    {
+      "id": "shadow-sovereign",
+      "name": "Shadow Sovereign",
+      "tier": 10
     }
   ],
   "recipes": [
@@ -37811,6 +37866,6908 @@
       "parentB": "tidal-serpent",
       "parentC": "world-tree-sprite",
       "resultId": "tsunami-dragon"
+    },
+    {
+      "id": "recipe-cde888fd",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "golden-boar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4bf85084",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "inferno-lion",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4d8a96b5",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "jackalope",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-e95d0d86",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "lotus-toad",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-831e290a",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "magma-tortoise",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-909ba7cf",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "moss-colossus",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-01206e1f",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "sand-wyrm",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4a28b1a7",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-20858ce6",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-d0f38067",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-97bc4baf",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-3df04f62",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5e4bfcf2",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4c7c9be1",
+      "parentA": "golden-boar",
+      "parentB": "aurora-elk",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-1747ce8a",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "glacier-wolf",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5f69d8e0",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "golden-boar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-13aa4c75",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "inferno-lion",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-8fb31980",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "jackalope",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5e3dc5f2",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "lotus-toad",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5d25cf8c",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "magma-tortoise",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-bbef84dd",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "moss-colossus",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5820efb2",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "sand-wyrm",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-310dc6ec",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-ee0cd7bc",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-250e266b",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-55f0b4e8",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-c3bbf708",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-153e0565",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-f6f75f74",
+      "parentA": "glacier-wolf",
+      "parentB": "frost-ram",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-edc806bc",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "golden-boar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-d09c8cbf",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "inferno-lion",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-3eba918d",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "jackalope",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-dce2f498",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "lotus-toad",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-1ae289fa",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "magma-tortoise",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-34b9dfb1",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "moss-colossus",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-7e877861",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "sand-wyrm",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-ca370537",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4fde18d6",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-233c30bb",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-13ffa64c",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-fb3ab14e",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-05432277",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4344f003",
+      "parentA": "golden-boar",
+      "parentB": "frost-ram",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-d691d87e",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "jackalope",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-981b30e0",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "lotus-toad",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-c296028e",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "magma-tortoise",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-faed1da4",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "moss-colossus",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-03b2cffd",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "sand-wyrm",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-0992d745",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-6897420b",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-332d103c",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5c91474f",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-5c5a8c44",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-292bc0e8",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-b09ec216",
+      "parentA": "jackalope",
+      "parentB": "frost-ram",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-7a0d4c96",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-8cdd8eb6",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-1854dee4",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-fc4f5806",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-903bf42c",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-bd8f93c5",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-85c2e313",
+      "parentA": "shadow-beast",
+      "parentB": "frost-ram",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-b8f6d101",
+      "parentA": "tidal-serpent",
+      "parentB": "frost-ram",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-a173d45a",
+      "parentA": "tidal-serpent",
+      "parentB": "frost-ram",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-9f939715",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "golden-boar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-e80ae05d",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "inferno-lion",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-4b5b268f",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "jackalope",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-44cdc1df",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "lotus-toad",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-0e64f91a",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "magma-tortoise",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-34c0501b",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "moss-colossus",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-85df37ac",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "sand-wyrm",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-400a5a3e",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "shadow-beast",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-9433433f",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "shadow-jaguar",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-b27334b8",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "sky-whale",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-d02b98c3",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "storm-roc",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-08955369",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "sun-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-85c35b8f",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "tidal-serpent",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-7199f99f",
+      "parentA": "golden-boar",
+      "parentB": "glacier-wolf",
+      "parentC": "world-tree-sprite",
+      "resultId": "snow-lion"
+    },
+    {
+      "id": "recipe-efaada97",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "abyssal-whale",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-191c654e",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "ancient-oak-guardian",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-a5144594",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "comet-stag",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-f93ba057",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-29f74f8c",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "feathered-serpent",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-c903f207",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "gaia-beast",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-5cfa8d45",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "moon-rabbit",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-dd5d561d",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "night-hunter",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-a57e1e9e",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "oracle-owl",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-aa86c1d2",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "snow-lion",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-9bd17929",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-231f6d9f",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-5cf45bae",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-c983244d",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-1df1d771",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-e5763a19",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b583be9b",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-0728a0d0",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-0f454ba1",
+      "parentA": "abyssal-whale",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-3007304b",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "ancient-oak-guardian",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-ddf135f2",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "comet-stag",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-16a838e7",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-13a70a93",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "feathered-serpent",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-90e77344",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "gaia-beast",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-f0573bb7",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "moon-rabbit",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b5366f8e",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "night-hunter",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-d4353896",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "oracle-owl",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-2bb56c29",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "snow-lion",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-1618c5d3",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-748646ec",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-8288a286",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-c9ed6bb4",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-e37d3175",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-74b360d2",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-c1c5c50f",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-0ed6bf96",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-fba4f6e5",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-6233cf17",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "feathered-serpent",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-02b7b94c",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "gaia-beast",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-934afd0c",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "moon-rabbit",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-7a316ac8",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "night-hunter",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b6d75c1f",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "oracle-owl",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-4669e7d6",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "snow-lion",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-ad398182",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-4ee81f9a",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-827f5cc7",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-80cf1870",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-16fb6379",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-a1a6fdb0",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-dc66f404",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-c4ee86e6",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-66743a7d",
+      "parentA": "feathered-serpent",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-889a1381",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "snow-lion",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-2b8ca19a",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b852fc6a",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-f11f2d4c",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-698dc87f",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-77a40729",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-36264dc6",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-0f1519bc",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-f33a7f37",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-2fdbb34e",
+      "parentA": "snow-lion",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-e26740ab",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-4daa98d0",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-1b82307e",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b7ccfc7d",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-8a4f265a",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-38ed8554",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-98fab580",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-85f084d0",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-eb68a376",
+      "parentA": "solar-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-e75a61f4",
+      "parentA": "tsunami-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-54cbcf15",
+      "parentA": "tsunami-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b7266477",
+      "parentA": "tsunami-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-f7edbffc",
+      "parentA": "tsunami-dragon",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-93a0cf99",
+      "parentA": "tsunami-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-8d516f81",
+      "parentA": "tsunami-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-b987106e",
+      "parentA": "tsunami-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-819f0542",
+      "parentA": "tsunami-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-fd763f72",
+      "parentA": "typhoon-turtle",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-e7129d78",
+      "parentA": "typhoon-turtle",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-902aa069",
+      "parentA": "typhoon-turtle",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-26558983",
+      "parentA": "typhoon-turtle",
+      "parentB": "tsunami-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-447cb081",
+      "parentA": "typhoon-turtle",
+      "parentB": "tsunami-dragon",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-2818cad1",
+      "parentA": "typhoon-turtle",
+      "parentB": "tsunami-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-6e8a9c6c",
+      "parentA": "void-panther",
+      "parentB": "tsunami-dragon",
+      "parentC": "void-panther",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-01e9cc06",
+      "parentA": "void-panther",
+      "parentB": "tsunami-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "ocean-sovereign"
+    },
+    {
+      "id": "recipe-2fa045b7",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b4d396c0",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-dd7da686",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b71b5f43",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-823d69ae",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-6b816cb4",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-d90154ea",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f5ed741a",
+      "parentA": "star-eagle",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2ccd4587",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-74dec439",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-bab14ea1",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-691fc208",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-9db19503",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8de4eea7",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-81c34f51",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f55d3341",
+      "parentA": "star-eagle",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4418438f",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-093cf053",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-238527b8",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-c1c23df8",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-d4bea4c6",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-6d370831",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-47fd974f",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-e0072750",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8d676615",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-c211a086",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-e86b6527",
+      "parentA": "oracle-owl",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-1b2b8479",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "feathered-serpent",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-78ce9b19",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "gaia-beast",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-6b427ccd",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "moon-rabbit",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-6666c87c",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "night-hunter",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-81a0e55f",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-c23c0bef",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b9374bf0",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f70d1255",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-c4e34220",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2099eb4a",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-94a01a27",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-498935d0",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4ced38df",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-447bc230",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4ab3a289",
+      "parentA": "feathered-serpent",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-119e2d45",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-60c34fab",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b539564f",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-390c7843",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-91d0daca",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8d0780d6",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2ef10ee4",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-acf56fbd",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-0392edbf",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-25319890",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-cf30650d",
+      "parentA": "oracle-owl",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f69ced31",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "snow-lion",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-97f3ba44",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "solar-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-3980d293",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-209a023a",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2f349ef4",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-646be2e5",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-0f793bc4",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-08efd6c2",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-fbc00e7c",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-841ac6aa",
+      "parentA": "snow-lion",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f43edfb8",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b747e5ba",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2109e20e",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-0bd907f9",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-37b4774e",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-92a9ef9f",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-3d6bfad7",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-35e92c23",
+      "parentA": "star-eagle",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-9b9a18e7",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-5f1bc4d3",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-032f0808",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-18ccb280",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-ed49aa23",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-aebde4c0",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4d7cfee7",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4b83f103",
+      "parentA": "star-eagle",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-79e70bb3",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-863569f5",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-0f4863fa",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-54eafd0a",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8f01bbee",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-724a6f2c",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-12fd9ac3",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-c6d60e45",
+      "parentA": "star-eagle",
+      "parentB": "night-hunter",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-edb0a5be",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4556067c",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-a5451b10",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8f4ba965",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-da0bc990",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4a7cf1ec",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b38cc25e",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-0983d4bf",
+      "parentA": "star-eagle",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-9a931bd9",
+      "parentA": "tsunami-dragon",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-4a18e2ab",
+      "parentA": "tsunami-dragon",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-7cd00142",
+      "parentA": "tsunami-dragon",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-73868faa",
+      "parentA": "tsunami-dragon",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-2355edee",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "star-eagle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f3c8fb74",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-32ded247",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-62990451",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-69b48b32",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8399f608",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b9057e97",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f22834f7",
+      "parentA": "star-eagle",
+      "parentB": "star-eagle",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-be969520",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "tempest-phoenix",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-9f8b8811",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "thunder-elephant",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-3e685b82",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "thunder-tiger",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b42d0974",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-b36406d9",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-fcddf332",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-3ef5055c",
+      "parentA": "tempest-phoenix",
+      "parentB": "star-eagle",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f1cffa1e",
+      "parentA": "tsunami-dragon",
+      "parentB": "star-eagle",
+      "parentC": "tsunami-dragon",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-ac46aeb0",
+      "parentA": "tsunami-dragon",
+      "parentB": "star-eagle",
+      "parentC": "typhoon-turtle",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-fa4e8454",
+      "parentA": "tsunami-dragon",
+      "parentB": "star-eagle",
+      "parentC": "void-panther",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-8f139dfc",
+      "parentA": "tsunami-dragon",
+      "parentB": "star-eagle",
+      "parentC": "volcano-titan",
+      "resultId": "sky-sovereign"
+    },
+    {
+      "id": "recipe-f885e2b9",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-d0bf0b43",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-09185ca9",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-47e3a061",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-78183186",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-83bd444d",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-e7682f38",
+      "parentA": "tempest-phoenix",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-6c9c5c01",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-027e4a0a",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-72e8f039",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-f7653d45",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-2b083daf",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-661a99fd",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-44817b9c",
+      "parentA": "tempest-phoenix",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-9b73fd7e",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "feathered-serpent",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-677b658d",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "gaia-beast",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-429cb88f",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "moon-rabbit",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-31a8da73",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "night-hunter",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-6eacf012",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-3b25e7d7",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-ed6b44e9",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-aac4d2a9",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-113c207e",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-79aec771",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-249bdee4",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-bbb26b1b",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-cf6ae17c",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-7a24e127",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-add2e135",
+      "parentA": "feathered-serpent",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-9b1c2a32",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-74394838",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-672a4e96",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-d998949b",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-5d39070a",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-9fdf12db",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-304b499f",
+      "parentA": "tempest-phoenix",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-4831c260",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-6235af6e",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-8a12dfe2",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-97b37389",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-4368c727",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-889b94da",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-42b38082",
+      "parentA": "tempest-phoenix",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-e9ce7a3f",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-7488b22c",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-ea2fdd6f",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-db753170",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-5ea87936",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-e92b7f17",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-dbe4a946",
+      "parentA": "tempest-phoenix",
+      "parentB": "night-hunter",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-815782bc",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "oracle-owl",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-72cd114a",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "snow-lion",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-1936399c",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "solar-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-015df1f4",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "star-eagle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-420f7ccc",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-f1f76264",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-9b29505d",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-82c172d1",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-1a611aae",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-cd048a9d",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-11355e2b",
+      "parentA": "oracle-owl",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-c7bbcd7e",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-d32081d7",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-b17be7bf",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-9cc654a1",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-7b04865d",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-bcf2d875",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-bb5a5e09",
+      "parentA": "tempest-phoenix",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-8a210f36",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "tempest-phoenix",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-b22dd4cf",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-900c42e8",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-fa2cb00e",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-ffcdd86e",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-645ed7f2",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-d78853d8",
+      "parentA": "tempest-phoenix",
+      "parentB": "tempest-phoenix",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-2190209e",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "thunder-elephant",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-2fe3a4e6",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "thunder-tiger",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-f42a1be3",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-e3646531",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-aa3898dd",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-c56756c8",
+      "parentA": "thunder-elephant",
+      "parentB": "tempest-phoenix",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-03e29ef6",
+      "parentA": "tsunami-dragon",
+      "parentB": "tempest-phoenix",
+      "parentC": "tsunami-dragon",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-0391f1df",
+      "parentA": "tsunami-dragon",
+      "parentB": "tempest-phoenix",
+      "parentC": "typhoon-turtle",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-78666d03",
+      "parentA": "tsunami-dragon",
+      "parentB": "tempest-phoenix",
+      "parentC": "void-panther",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-480f06e5",
+      "parentA": "tsunami-dragon",
+      "parentB": "tempest-phoenix",
+      "parentC": "volcano-titan",
+      "resultId": "time-phoenix"
+    },
+    {
+      "id": "recipe-82e0629c",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "ancient-oak-guardian",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-dc2a7c3c",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "comet-stag",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-2762aec0",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-643b40ec",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "feathered-serpent",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-ca716d16",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "gaia-beast",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6b49c3e0",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-e38d76b2",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-575d04ce",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-f78aa99f",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-983cb879",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-cd9cef55",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-0070b04f",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-75595513",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-c9b17a6e",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6e7350b9",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-e6509904",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-78aff8cf",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-a4e92799",
+      "parentA": "ancient-oak-guardian",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-a44e995f",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "comet-stag",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-862179c0",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8fcc3ec2",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "feathered-serpent",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-3563db58",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "gaia-beast",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8ea338e1",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-dae90057",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-f86d03fd",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-0090c470",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-79c627c1",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-7ccfee14",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8ab67036",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-209f0e64",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-981e211f",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-597d2b53",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6c7f527a",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-96a12e29",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-94aad2ed",
+      "parentA": "comet-stag",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-923153b3",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "gaia-beast",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6659f839",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-d6bbdae1",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-1ac32169",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6026ab72",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-c1969ff4",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-908d55c6",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-d04ee0d5",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-ce2ad5d8",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-dcbd861f",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-d4ad2c36",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-e408ca5a",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-de464407",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-4609fe11",
+      "parentA": "gaia-beast",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8e427b93",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-909a82c2",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-6f66e283",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-f5d44c31",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-48b74fb5",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-06bab24f",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-93f67014",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-fd14cb79",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-7772d3dd",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-7152815f",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-a7343ed1",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-3831d589",
+      "parentA": "night-hunter",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-0b621152",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "snow-lion",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-ff8711ee",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "solar-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-e0980588",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-9bbe0e90",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-d7a55fc8",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-714341b6",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-64cd6fd5",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-50a14a99",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8f87eab7",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-4a740a22",
+      "parentA": "snow-lion",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-363fd800",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-d5b63ba1",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-5011ceae",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-da4e9f8b",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-54d3208e",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-8b502253",
+      "parentA": "thunder-elephant",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "forest-sovereign"
+    },
+    {
+      "id": "recipe-f833741a",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-86888089",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "feathered-serpent",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0ce2362b",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "gaia-beast",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b7890b95",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-16fc38a2",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-c640962f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-13051c67",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-5df21cfe",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-3ce91ef0",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-de66199a",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-85453e31",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b3936874",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-17236e8f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0287388c",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-4900082f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-43cf65af",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-525566fa",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "moon-rabbit",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-d216c551",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "night-hunter",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0df18cd5",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-a169db6c",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-ca62f2e8",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-a1e4c311",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-c77a1ddc",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-c73c3c22",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0b91f245",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-23c44b15",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b1ed4abc",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-60c95197",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-5251934f",
+      "parentA": "moon-rabbit",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-a55d4df8",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "moon-rabbit",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-68edc6e1",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "night-hunter",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-cd171a82",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-09d8eac9",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-3eac975c",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-3e2589e0",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-cc951cf2",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-8631d69a",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-4d555f5f",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-31dca588",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-31c865dd",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0ad27fde",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-7d45891c",
+      "parentA": "moon-rabbit",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-3e2a44c5",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "gaia-beast",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-f6531a4f",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "moon-rabbit",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-79314615",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "night-hunter",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-67e036b4",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "oracle-owl",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-233bd343",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-abed43cb",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-9bc8bca9",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-68e54c14",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-1ffc8ce9",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-a944f152",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-3146d1d3",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-94618663",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-71e20fa5",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-188265ea",
+      "parentA": "gaia-beast",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-641df092",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "night-hunter",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b91a1190",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "oracle-owl",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-d95a9e67",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-53970554",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-192a1a48",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-cf8025c9",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-60ce851b",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-38feec48",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-d445fbfd",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-bb112ab6",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-df2a80fe",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-46769e21",
+      "parentA": "night-hunter",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-0ebc7a0d",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "snow-lion",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-db792bdd",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "solar-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-324f0d7a",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "star-eagle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b6c8ace0",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-323e050c",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-03830160",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-cdd1c7ff",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-d725e8c5",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-b24b5405",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-a73095cd",
+      "parentA": "snow-lion",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "celestial-unicorn"
+    },
+    {
+      "id": "recipe-1d5f085f",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "feathered-serpent",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-19cba3fd",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "gaia-beast",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-b8c4f635",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-cbd2a293",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-4250402d",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-dc305988",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ec09eab0",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ff71ab17",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ec22b7f6",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-029001b3",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2ef6e833",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-6fd0a234",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ab1c61d2",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-9225eff7",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-49951baa",
+      "parentA": "feathered-serpent",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-83e7a7b5",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-d9c2b501",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-47bf96dc",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-8b3432fd",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-bed07152",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-54f6a5bd",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-39a1036a",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f2debade",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-a273d651",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-9fd6635b",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-4916978e",
+      "parentA": "oracle-owl",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-d12bd70e",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "feathered-serpent",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2a98cc24",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "gaia-beast",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-5aa14674",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "moon-rabbit",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-996a0cbb",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "night-hunter",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-cb1141f5",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3a4eeb8a",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-7afb13b1",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-02167c14",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-842e115d",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-8e741844",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-e141851a",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-4687771b",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-76ad7be9",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ee14b6a9",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-91b0a5ca",
+      "parentA": "feathered-serpent",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-eb47302b",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "moon-rabbit",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f2c4b2e4",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "night-hunter",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-527f1381",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f8d2e860",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f30a7c0a",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2b74f2f8",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-b24e6bde",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f6574f3e",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1b8adecd",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-a526f2ae",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-7196e8f4",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1cdebde2",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ba6736fd",
+      "parentA": "moon-rabbit",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-a5f94afa",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-18c0dc23",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-8c55d3f4",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-bcdb9789",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-bbe9cca6",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-ef2dd42b",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-422c2fa5",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3b60718f",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-88405ea0",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-73df55ff",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-dc39f973",
+      "parentA": "oracle-owl",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-84ca5166",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-dddd8442",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-c371586a",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-16425d1c",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-35177b7b",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2987fb00",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-b9c72409",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-350c098a",
+      "parentA": "star-eagle",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-b67c3fd9",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-7ab9d23d",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-0c39bf8b",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2eb288ae",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-eba47072",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-859eff3a",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1bc1365a",
+      "parentA": "tempest-phoenix",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-00eecfcb",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-587594b9",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-427d272b",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-a80ac902",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-2a33d101",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-f2dedc83",
+      "parentA": "thunder-elephant",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-670ee101",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-a4ddfcc9",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-66db0046",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-fc242582",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-17d5be45",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-317aa30e",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3d1d779c",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-e9e05639",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3b0b722b",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-e8193a12",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-8289e72e",
+      "parentA": "oracle-owl",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-e0a289bc",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "oracle-owl",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1ca62f1b",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "snow-lion",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-eaf49339",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "solar-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-d5099176",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "star-eagle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1c150899",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-fa0372c7",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3308c01c",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-9ae46e37",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-5aaeb40b",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-97d3f8a2",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-07c92f3a",
+      "parentA": "oracle-owl",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-1a9a32a6",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-7102e1de",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-05132a6e",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-8051f370",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-3651fc87",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-d9226eaa",
+      "parentA": "thunder-elephant",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-79f3f444",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "thunder-elephant",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-6708f0f3",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "thunder-tiger",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-bac4d20e",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "tsunami-dragon",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-64ca0cef",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "typhoon-turtle",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-54ebe4fe",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "void-panther",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-5aa9384b",
+      "parentA": "thunder-elephant",
+      "parentB": "star-eagle",
+      "parentC": "volcano-titan",
+      "resultId": "sun-griffin"
+    },
+    {
+      "id": "recipe-23575436",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-46adf205",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "feathered-serpent",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-a1d469b2",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "gaia-beast",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-a142ab81",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "moon-rabbit",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-1cd818d4",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "night-hunter",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-422c453a",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b0ace1ef",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-1bb5bf92",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-870dd814",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-f5118bad",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b9b184ba",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-eabad4ec",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4b384a15",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-21942860",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-455271bf",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-0eb3e83f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-9583cddd",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-7451c157",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6b211b0c",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-dc30bae8",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-3963fa1d",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-c92d93f9",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-ee36e9a8",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-ce9fcbf3",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-a743c70f",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6d922a08",
+      "parentA": "snow-lion",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b9679b57",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b574ba9b",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-1c7471e5",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-8f799c9a",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-22bed4eb",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-590f0595",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-00149d1a",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-8a2a15ad",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-85d4cab9",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6d0cb247",
+      "parentA": "snow-lion",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-25962a39",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4d953e56",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4129b979",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-c3b33ae9",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-00487815",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-67016852",
+      "parentA": "thunder-elephant",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4a477743",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "snow-lion",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-c5b434c5",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "solar-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-f43b78c5",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-cfdb1acc",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4dc4b004",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b752a80d",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6fe93394",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-afa036b6",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-5a8b84d1",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-d6b4117a",
+      "parentA": "snow-lion",
+      "parentB": "oracle-owl",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b8a9aeda",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "snow-lion",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-06faa4af",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "solar-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-e08fb36f",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6141bda6",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-9ff74dc6",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-022d55ca",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-97089b66",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-952f1f7e",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-88b61ca5",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-e6bdf2ed",
+      "parentA": "snow-lion",
+      "parentB": "snow-lion",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-74638c51",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "star-eagle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-22ac9954",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-da08563c",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-f7d3e07e",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-a2c0e144",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-09122231",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b9c34b4f",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-dd224da0",
+      "parentA": "star-eagle",
+      "parentB": "snow-lion",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4a759879",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "tempest-phoenix",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-45c654c7",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-4d03d648",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-e4caf444",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-6e279330",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-1cb48169",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-5ce8f3f9",
+      "parentA": "tempest-phoenix",
+      "parentB": "snow-lion",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-7e4dfe23",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "thunder-elephant",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-de9385e6",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "thunder-tiger",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-39ad52fb",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "tsunami-dragon",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-02128726",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "typhoon-turtle",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-00491c47",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "void-panther",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-a7a77fbc",
+      "parentA": "thunder-elephant",
+      "parentB": "snow-lion",
+      "parentC": "volcano-titan",
+      "resultId": "aurora-sovereign"
+    },
+    {
+      "id": "recipe-b73a28fe",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "comet-stag",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-350a181a",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-22d49d73",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "feathered-serpent",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-09faf6e0",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "gaia-beast",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-3d0a99c9",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "moon-rabbit",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-0347f3be",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "night-hunter",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e8d881fd",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-378de493",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-72f7be0d",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-4b7283c1",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e51445fd",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-16991202",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-9e34698e",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-b5f53eec",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d85813be",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-eecb9f7c",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7ab91907",
+      "parentA": "comet-stag",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e342000d",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "gaia-beast",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7cfa1083",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "moon-rabbit",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-aa6d2f9e",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "night-hunter",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2df0a74d",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "oracle-owl",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-14f5c3e5",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "snow-lion",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2d0649bf",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e4bf272e",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-90729da8",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-8e2650e2",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-c459f47f",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-f200bd2b",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-a9eb9493",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2a17adc5",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-b7a42b7b",
+      "parentA": "gaia-beast",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-07d99ca4",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e87527d7",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-35b638d7",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7a4907c8",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-14065832",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2ed8e65e",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2cd68110",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7a6d529b",
+      "parentA": "star-eagle",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-ccb404d5",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-996ebc40",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-2939f52f",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7530a47f",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-3c013f5f",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-636ce4db",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-8788332a",
+      "parentA": "tempest-phoenix",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-01666665",
+      "parentA": "tsunami-dragon",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-cab38241",
+      "parentA": "tsunami-dragon",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-8fd12097",
+      "parentA": "tsunami-dragon",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d6586070",
+      "parentA": "tsunami-dragon",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-5b29a0b8",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "eternal-frost-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-c8809b4f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "feathered-serpent",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-3e61b64e",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "gaia-beast",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-6c0b2780",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "moon-rabbit",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-ba05db8f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "night-hunter",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-4e980e9a",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-5a029257",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-01920275",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-f4ea0169",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-72e4c986",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-6309d55f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7ea61938",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-1d038901",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-893c86d0",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-5ab7796f",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-523ddc80",
+      "parentA": "eternal-frost-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-72e3b675",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "gaia-beast",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-604ad1f3",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "moon-rabbit",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-a32ad126",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "night-hunter",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-68432c1a",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7d995d2b",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d14fa1d4",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-705ae7c0",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-b22a0305",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-fc038dc4",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e0922096",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-1bd180f2",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-db226683",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-f2935400",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-8e5f9778",
+      "parentA": "gaia-beast",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d5831403",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-1cf49429",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7875c329",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-4c875486",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-ce62170a",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-e0a80eeb",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-eee8d97d",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-40b352c2",
+      "parentA": "star-eagle",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-c3cd4512",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-7bfdf53e",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-dd4d306b",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-23d8fe2b",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-b752c963",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d4a14793",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-d57bafdc",
+      "parentA": "tempest-phoenix",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-ba4d873e",
+      "parentA": "tsunami-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-a66dc5ab",
+      "parentA": "tsunami-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-172e4657",
+      "parentA": "tsunami-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-ad9625c5",
+      "parentA": "tsunami-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "frost-sovereign"
+    },
+    {
+      "id": "recipe-35d27571",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "moon-rabbit",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-77111c7d",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "night-hunter",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-b9344f67",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "oracle-owl",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6c8ac2d5",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f358cee2",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-1fa75736",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-dad7af57",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-73bd17fd",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-dbf7a1a0",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-2dcff9ab",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-9b400086",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-2de675c0",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-a88a4e36",
+      "parentA": "moon-rabbit",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-32b5e22b",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-553dc353",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-42c7c203",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-965ab078",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-e467114d",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f854d3ed",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-49c69db5",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-09011da4",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-de85752a",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-ed582312",
+      "parentA": "snow-lion",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-bcf1f73b",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-57424970",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6600d73a",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-1b4f01a8",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6b10a66c",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6ac4fc4c",
+      "parentA": "thunder-elephant",
+      "parentB": "ancient-oak-guardian",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f6bd346f",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "gaia-beast",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-ae8dc86c",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "moon-rabbit",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-bc84f109",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "night-hunter",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-a70d9a2c",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "oracle-owl",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-682d5750",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-db404435",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-9b1b4cc0",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6156948e",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-9f73f645",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-9c617930",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f5c1d0e2",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f159c47f",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-38af5fd4",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-0f48ee97",
+      "parentA": "gaia-beast",
+      "parentB": "feathered-serpent",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-d85c5ba0",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "moon-rabbit",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-63bec4bf",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "night-hunter",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6012a8c1",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "oracle-owl",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-619235f6",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-eae6f313",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f08ed936",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-279c0d8f",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-631407f4",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-48f13592",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-fd2f6994",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-3b0957f2",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6457517f",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-b7f09607",
+      "parentA": "moon-rabbit",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-df1033e8",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-4bfa99e4",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-ede28cbf",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-bb817acc",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-5161d53a",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-c4dd8cf8",
+      "parentA": "thunder-elephant",
+      "parentB": "gaia-beast",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-596d335e",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "moon-rabbit",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-48a521b8",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "night-hunter",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-1092c2ba",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "oracle-owl",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-39fac5d6",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f14ec920",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-b7bfc719",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-21b2796d",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-ecd69349",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-abd60565",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-18a280ae",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-75e9c68d",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-f69de17d",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-7e03d35d",
+      "parentA": "moon-rabbit",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-5490c1c2",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "night-hunter",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-c0acbbe6",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "oracle-owl",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-12d34827",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "snow-lion",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-7e4fe547",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "solar-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-8a86d6f9",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "star-eagle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-82cbde88",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "tempest-phoenix",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-9ded2a3a",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-elephant",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-00ee741f",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "thunder-tiger",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-c2cac9e9",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "tsunami-dragon",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-68e88d52",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "typhoon-turtle",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-6c4ad679",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "void-panther",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-cf4517eb",
+      "parentA": "night-hunter",
+      "parentB": "moon-rabbit",
+      "parentC": "volcano-titan",
+      "resultId": "dream-sovereign"
+    },
+    {
+      "id": "recipe-a47f4360",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "night-hunter",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-608a7a95",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "oracle-owl",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-667a3426",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "snow-lion",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-5e775df4",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-88dfe679",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-f259a94c",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-916d5df8",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-21be92b9",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-fd57bdf3",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-29cb3adb",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-9c499cca",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-8f75c3a7",
+      "parentA": "night-hunter",
+      "parentB": "abyssal-whale",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-0de9e750",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-f0cd52d8",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-7e2660f3",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-2b7c8cb2",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-317dcd33",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-a571f085",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-e0fa5e96",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-dcb42e1d",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-9c662ddb",
+      "parentA": "solar-dragon",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-b0aaa12f",
+      "parentA": "void-panther",
+      "parentB": "comet-stag",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-21b471c4",
+      "parentA": "void-panther",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-34d491c5",
+      "parentA": "volcano-titan",
+      "parentB": "comet-stag",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-a80f9322",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "night-hunter",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-52de076f",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "oracle-owl",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-f591df06",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "snow-lion",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-d257f1ce",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-bd2ad674",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-77dfb299",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-0d475840",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-cb0e1c9e",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-1f478253",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-9bb3ce15",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-61580838",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-fdc4888d",
+      "parentA": "night-hunter",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-5ba79ede",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-7cc4bc2e",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-01477da4",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-3ae1f3f6",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-617e49c9",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-0cf7bd2b",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-dc1c7d6c",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-184ba6ab",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-b29d5f66",
+      "parentA": "solar-dragon",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-3836f12c",
+      "parentA": "void-panther",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-ae195eb5",
+      "parentA": "void-panther",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-c6187770",
+      "parentA": "volcano-titan",
+      "parentB": "eternal-frost-dragon",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-d751b07b",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "night-hunter",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-9d8bb7b0",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "oracle-owl",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-edcdd568",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "snow-lion",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-f6caa7b9",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-71eb751a",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-f9baa311",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-e39e739b",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-b20eea2a",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-96f0f7b5",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-2a926c71",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-1287ab63",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-c27931c8",
+      "parentA": "night-hunter",
+      "parentB": "night-hunter",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-63d937cc",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "snow-lion",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-59990a89",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "solar-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-431c951e",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "star-eagle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-b8177a0f",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "tempest-phoenix",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-400518d3",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "thunder-elephant",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-7ae544fd",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "thunder-tiger",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-20645f22",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-e37346f6",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-c6a0cb37",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-9f6c1e70",
+      "parentA": "snow-lion",
+      "parentB": "night-hunter",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-7a8ea711",
+      "parentA": "tsunami-dragon",
+      "parentB": "night-hunter",
+      "parentC": "tsunami-dragon",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-99551071",
+      "parentA": "tsunami-dragon",
+      "parentB": "night-hunter",
+      "parentC": "typhoon-turtle",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-2996afeb",
+      "parentA": "tsunami-dragon",
+      "parentB": "night-hunter",
+      "parentC": "void-panther",
+      "resultId": "shadow-sovereign"
+    },
+    {
+      "id": "recipe-8cc5a0d6",
+      "parentA": "tsunami-dragon",
+      "parentB": "night-hunter",
+      "parentC": "volcano-titan",
+      "resultId": "shadow-sovereign"
     }
   ],
   "starters": [

@@ -1,4 +1,6 @@
-export const PREPARED_PORTRAITS = [
+import { UNDISCOVERED } from "@/lib/undiscovered";
+
+const NAME_ALIASES = [
   "clownfish",
   "seahorse",
   "crab",
@@ -24,3 +26,8 @@ export const PREPARED_PORTRAITS = [
   "angel-fish",
   "manta",
 ] as const;
+
+export const PREPARED_PORTRAITS: readonly string[] = [
+  ...UNDISCOVERED.map((creature) => creature.id),
+  ...NAME_ALIASES,
+];

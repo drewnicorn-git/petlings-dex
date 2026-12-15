@@ -50,6 +50,7 @@ import {
   type StarterOption,
 } from "@/lib/merge";
 import { starterListLabel, storageKey, type FarmId } from "@/lib/farms";
+import { findUndiscovered, undiscoveredFor } from "@/lib/undiscovered";
 import { tierStyle } from "@/lib/tiers";
 import { STARTER_NAMES, type BoardToken, type StarterCounts } from "@/lib/types";
 
@@ -546,6 +547,20 @@ function BreakdownView({
           ) : null,
         )
       )}
+    </div>
+  );
+}
+
+function SpriteReady({ name, farm, tier }: { name: string; farm: FarmId; tier: number }) {
+  const match = findUndiscovered(name, farm);
+  if (!match) return null;
+  return (
+    <div className="flex items-center gap-3 rounded-xl bg-muted px-3 py-2">
+      <CreatureArt name={match.name} id={match.id} size={64} />
+      <p className="text-sm">
+        {match.name} already has a sprite
+        {match.tier === tier ? ". Saving this name puts it on the board." : ` for tier ${match.tier}.`}
+      </p>
     </div>
   );
 }
@@ -1238,7 +1253,11 @@ export function MergeBoard({ tokenSize }: { tokenSize: TokenSize }) {
 
   return (
     <div className="grid gap-3 lg:grid-cols-[240px_minmax(0,1fr)]">
-      <Palette creatures={catalog.creatures} onPointerDown={startPaletteDrag} />
+      <Palette
+        creatures={catalog.creatures}
+        waiting={undiscoveredFor(farm)}
+        onPointerDown={startPaletteDrag}
+      />
       <div className="flex min-w-0 flex-col gap-2">
       <div className="flex flex-wrap items-end justify-between gap-2">
         <div className="flex flex-wrap items-end gap-3">
@@ -1594,6 +1613,11 @@ export function MergeBoard({ tokenSize }: { tokenSize: TokenSize }) {
                   placeholder="River Dragon"
                 />
               </div>
+              <SpriteReady
+                name={draftName}
+                farm={farm}
+                tier={(catalog.creatures.find((creature) => creature.id === mystery.parentA)?.tier ?? 1) + 1}
+              />
               <ul className="max-h-64 space-y-1 overflow-y-auto pr-1">
                 {batchThirds.map((thirdId) => (
                   <li key={thirdId} className="text-xs break-words">
@@ -1632,6 +1656,15 @@ export function MergeBoard({ tokenSize }: { tokenSize: TokenSize }) {
                   placeholder="River Dragon"
                 />
               </div>
+              <SpriteReady
+                name={draftName}
+                farm={farm}
+                tier={
+                  mystery
+                    ? (catalog.creatures.find((creature) => creature.id === mystery.parentA)?.tier ?? 1) + 1
+                    : 1
+                }
+              />
               {nameError ? <p className="text-sm text-destructive">{nameError}</p> : null}
               <DialogFooter>
                 <Button type="button" variant="outline" onClick={() => setNameOpen(false)}>
