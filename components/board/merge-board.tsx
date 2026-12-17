@@ -1255,7 +1255,7 @@ export function MergeBoard({ tokenSize }: { tokenSize: TokenSize }) {
     <div className="grid gap-3 lg:grid-cols-[240px_minmax(0,1fr)]">
       <Palette
         creatures={catalog.creatures}
-        waiting={undiscoveredFor(farm)}
+        waiting={undiscoveredFor(farm, catalog.creatures)}
         onPointerDown={startPaletteDrag}
       />
       <div className="flex min-w-0 flex-col gap-2">

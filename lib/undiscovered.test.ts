@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { PREPARED_PORTRAITS } from "@/lib/portraits";
 import { seaCatalog, seedCatalog } from "@/lib/seed";
-import { findUndiscovered, UNDISCOVERED } from "@/lib/undiscovered";
+import { findUndiscovered, undiscoveredFor, UNDISCOVERED } from "@/lib/undiscovered";
 
 const freshIds = [
   "snow-lion",
@@ -39,5 +39,14 @@ describe("wiki sprites", () => {
     expect(findUndiscovered("World Turtle", "land")?.id).toBe("world-turtle");
     expect(findUndiscovered("world turtle", "sea")).toBeNull();
     expect(findUndiscovered("Ryujin", "sea")?.tier).toBe(10);
+    const landWaiting = undiscoveredFor("land", []);
+    expect(landWaiting.map((creature) => creature.id)).toContain("world-turtle");
+    const afterSave = undiscoveredFor("land", [{ id: "world-turtle", name: "World Turtle" }]);
+    expect(afterSave.map((creature) => creature.id)).not.toContain("world-turtle");
+    const renamedId = undiscoveredFor("land", [{ id: "world-turtle-2", name: "World Turtle" }]);
+    expect(renamedId.map((creature) => creature.id)).not.toContain("world-turtle");
+    expect(undiscoveredFor("sea", [{ id: "ryujin", name: "Ryujin" }]).map((creature) => creature.id)).not.toContain(
+      "ryujin",
+    );
   });
 });

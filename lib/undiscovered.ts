@@ -31,8 +31,18 @@ export const UNDISCOVERED: readonly UndiscoveredCreature[] = [
   { id: "pearl-sovereign", name: "Pearl Sovereign", tier: 10, farm: "sea" },
 ];
 
-export function undiscoveredFor(farm: FarmId): UndiscoveredCreature[] {
-  return UNDISCOVERED.filter((creature) => creature.farm === farm);
+export function undiscoveredFor(
+  farm: FarmId,
+  found: readonly { id: string; name: string }[],
+): UndiscoveredCreature[] {
+  const ids = new Set(found.map((creature) => creature.id));
+  const names = new Set(found.map((creature) => creature.name.toLowerCase()));
+  return UNDISCOVERED.filter((creature) => {
+    if (creature.farm !== farm) return false;
+    if (ids.has(creature.id)) return false;
+    if (names.has(creature.name.toLowerCase())) return false;
+    return true;
+  });
 }
 
 export function findUndiscovered(name: string, farm: FarmId): UndiscoveredCreature | null {
